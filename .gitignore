@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+deploy_bot/config.py
+deploy_bot/credentials.json
+deploy_bot/scraper/db.env
+deploy_parser/scraper/db.env
